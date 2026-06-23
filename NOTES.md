@@ -1,1 +1,2 @@
 - 2026-06-23: sandbox note #1
+- 2026-06-23: sandbox note #2
